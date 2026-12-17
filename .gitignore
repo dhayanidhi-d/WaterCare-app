@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.db
+serviceAccountKey.json
+static/daily_product_*.svg
+static/daily-*.svg
+static/ai_product_*.png

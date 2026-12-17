@@ -32,3 +32,5 @@ class MainActivity : ComponentActivity() {
         if (::web.isInitialized && web.canGoBack()) web.goBack() else super.onBackPressed()
     }
 }
+
+

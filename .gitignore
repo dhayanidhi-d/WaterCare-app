@@ -8,3 +8,11 @@ serviceAccountKey.json
 static/daily_product_*.svg
 static/daily-*.svg
 static/ai_product_*.png
+
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+__pycache__/
+califnco.db
+.env
